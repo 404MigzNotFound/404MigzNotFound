@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="280" viewBox="0 0 1080 280" role="img" aria-labelledby="title desc">
+<title id="title">Miguel Karlo Albaniel</title>
+<desc id="desc">Integration Engineer and Full-Stack Developer. A moving signal connects a tablet, a network switch and a server.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".32"><stop stop-color="#0c1b29"/><stop offset="1" stop-color="#113344"/></linearGradient>
+ <pattern id="grid" width="76" height="44" patternUnits="userSpaceOnUse"><path d="M0 22 38 0 76 22 38 44Z" fill="none" stroke="#71c9c2" opacity=".16"/></pattern>
+ <linearGradient id="fade"><stop/><stop offset="1" stop-color="white"/></linearGradient>
+ <mask id="mask"><path fill="url(#fade)" d="M390 0H1080V280H390Z"/></mask>
+ <g id="rack" stroke="#092536" stroke-linejoin="round" stroke-width="2">
+  <path d="m0 0 55 30 55-30v18L55 48 0 18Z" fill="#499093"/>
+  <path d="M55 30v18l55-30V0Z" fill="#32717b"/>
+  <path d="M0 0 55-30 110 0 55 30Z" fill="#b6ede1"/>
+  <path d="m8 10 23 13m37 6 33-18" stroke-width="5"/>
+  <circle cx="45" cy="32" r="3" fill="#ffe299" stroke="none"/>
+ </g>
+ <path id="line" d="M665 173l109 60 147-81 46 25 100-54"/>
+ <style>
+  text{font-family:Arial,Helvetica,sans-serif}
+  .packet{stroke-dasharray:6 120;animation:signal 3.5s linear infinite}
+  @keyframes signal{to{stroke-dashoffset:-126}}
+  @media(prefers-reduced-motion:reduce){.packet{animation:none}}
+ </style>
+</defs>
+<rect width="1080" height="280" rx="20" fill="url(#bg)"/>
+<rect width="1080" height="280" rx="20" fill="url(#grid)" mask="url(#mask)"/>
+<g transform="translate(53 0)">
+ <path d="M0 59h35" stroke="#ffa961" stroke-width="4"/>
+ <text x="49" y="64" fill="#8bdfd0" letter-spacing="3" font-size="16" font-weight="bold">404MIGZNOTFOUND</text>
+ <text y="127" font-size="50" letter-spacing="-1.6" font-weight="bold" fill="#fffcf2">Miguel Karlo Albaniel</text>
+ <text y="168" font-size="23" fill="#c7e1e4">Integration Engineer &amp; Full-Stack Developer</text>
+ <text y="227" font-size="17" font-weight="bold" fill="#ffbf84">Explore my work  ↗</text>
+</g>
+<use href="#line" fill="none" stroke="#4a9d9c" stroke-width="3"/>
+<use href="#line" class="packet" fill="none" stroke="#ffcc83" stroke-linecap="round" stroke-width="6"/>
+<use href="#rack" x="878" y="124"/><use href="#rack" x="878" y="101"/><use href="#rack" x="878" y="78"/>
+<use href="#rack" x="723" y="178"/>
+<g transform="translate(634 50) skewY(28)" stroke-linejoin="round">
+ <rect width="78" height="115" rx="8" fill="#072135" stroke="#85dace" stroke-width="5"/>
+ <rect x="8" y="10" width="62" height="88" rx="4" fill="#196675"/>
+ <path d="m23 53 11 11 22-25" stroke="#ffda95" stroke-width="6" fill="none"/>
+ <circle cx="39" cy="106" r="3" fill="#c6f2e5"/>
+</g>
+</svg>

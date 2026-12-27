@@ -1,16 +1,25 @@
-## Hi there 👋
+[![Miguel Karlo Albaniel • Integration Engineer & Full-Stack Developer • Open the interactive portfolio](signal.svg)](https://404migznotfound.github.io/Personal-Portfolio-Migz/)
 
-<!--
-**404MigzNotFound/404MigzNotFound** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I help schools roll out Apple devices. When a student can sign in but a classroom app never arrives, I trace the issue through enrollment, group membership and license assignment. I build browser simulations so other people can practice that kind of troubleshooting.
 
-Here are some ideas to get you started:
+**[Explore my portfolio](https://404migznotfound.github.io/Personal-Portfolio-Migz/)** · [Try a support ticket](https://404migznotfound.github.io/Personal-Portfolio-Migz/#tickets) · [View résumé](https://404migznotfound.github.io/Personal-Portfolio-Migz/#resume) · [LinkedIn](https://www.linkedin.com/in/miguel-karlo-albaniel/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Try something I built
+
+| Project | A good first experiment | Code |
+| --- | --- | --- |
+| [Skillgrid](https://404migznotfound.github.io/skillgrid/#/game) | Adjust gravity to clear a wall, then visit the garden to see how learning progress becomes a collection. | [Learning engine](https://github.com/404MigzNotFound/skillgrid) |
+| [PacketForge](https://404migznotfound.github.io/packetforge/) | Pause the network, open a packet and trace its route through the firewall. | [Network simulator](https://github.com/404MigzNotFound/packetforge) |
+| [Integration Command Center](https://404migznotfound.github.io/Personal-Portfolio-Migz/#cases/architecture) | Interrupt a simulated app assignment and find the missing step. | [3D portfolio](https://github.com/404MigzNotFound/Personal-Portfolio-Migz) |
+
+## How I work
+
+**Integration** · I connect Apple device management, identity and application delivery. [Walk through a rollout](https://404migznotfound.github.io/Personal-Portfolio-Migz/#role/integration).
+
+**Development** · I use JavaScript and Three.js for interactive experiences, Flutter for mobile, and PHP, MySQL and Supabase for application data. [Explore the engineering tour](https://404migznotfound.github.io/Personal-Portfolio-Migz/#role/development).
+
+**Handover** · I turn proof-of-concept results into demonstrations and training that client teams can repeat. [See a sample pilot](https://404migznotfound.github.io/Personal-Portfolio-Migz/#role/solutions).
+
+<!-- activity -->
+[Browse my public repositories](https://github.com/404MigzNotFound?tab=repositories)
+<!-- /activity -->
