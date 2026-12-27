@@ -10,6 +10,7 @@ I help schools roll out Apple devices. When a student can sign in but a classroo
 | --- | --- | --- |
 | [Skillgrid](https://404migznotfound.github.io/skillgrid/#/game) | Adjust gravity to clear a wall, then visit the garden to see how learning progress becomes a collection. | [Learning engine](https://github.com/404MigzNotFound/skillgrid) |
 | [PacketForge](https://404migznotfound.github.io/packetforge/) | Pause the network, open a packet and trace its route through the firewall. | [Network simulator](https://github.com/404MigzNotFound/packetforge) |
+| [Splicewing](https://404migznotfound.github.io/splicewing/) | Trim the animated sunset to four seconds and compare the new subtitle timestamps with the original cues. | [Video editor](https://github.com/404MigzNotFound/splicewing) |
 | [Integration Command Center](https://404migznotfound.github.io/Personal-Portfolio-Migz/#cases/architecture) | Interrupt a simulated app assignment and find the missing step. | [3D portfolio](https://github.com/404MigzNotFound/Personal-Portfolio-Migz) |
 
 ## How I work
@@ -20,6 +21,13 @@ I help schools roll out Apple devices. When a student can sign in but a classroo
 
 **Handover** · I turn proof-of-concept results into demonstrations and training that client teams can repeat. [See a sample pilot](https://404migznotfound.github.io/Personal-Portfolio-Migz/#role/solutions).
 
+## Public projects
+
 <!-- activity -->
-[3 original public repositories](https://github.com/404MigzNotFound?tab=repositories&type=source) · 0 stars · 0 forks received
+[Browse my public repositories](https://github.com/404MigzNotFound?tab=repositories)
 <!-- /activity -->
+
+[![Skillgrid tests](https://github.com/404MigzNotFound/skillgrid/actions/workflows/deploy.yml/badge.svg)](https://github.com/404MigzNotFound/skillgrid/actions/workflows/deploy.yml)
+[![PacketForge tests](https://github.com/404MigzNotFound/packetforge/actions/workflows/deploy.yml/badge.svg)](https://github.com/404MigzNotFound/packetforge/actions/workflows/deploy.yml)
+
+[How to contribute](CONTRIBUTING.md) · [Open the low-data portfolio](https://404migznotfound.github.io/Personal-Portfolio-Migz/?lite=1)

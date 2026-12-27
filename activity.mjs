@@ -18,6 +18,8 @@ for (let page = 1; ; page++) {
   if (batch.length < 100) break
 }
 assert(repos.length > 0)
+// Count public source repositories only. Re-run on changes to the
+// showcase as well as on the weekly schedule.
 const total = key => repos.reduce((sum, r) => sum + r[key], 0)
 const summary = `[${repos.length} original public repositories](https://github.com/${owner}?tab=repositories&type=source) · ${total('stargazers_count')} stars · ${total('forks_count')} forks received`
 writeFileSync(path, before.replace(region, '<!-- activity -->\n' + summary + '\n<!-- /activity -->'))
