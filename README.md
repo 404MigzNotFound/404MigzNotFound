@@ -21,5 +21,5 @@ I help schools roll out Apple devices. When a student can sign in but a classroo
 **Handover** · I turn proof-of-concept results into demonstrations and training that client teams can repeat. [See a sample pilot](https://404migznotfound.github.io/Personal-Portfolio-Migz/#role/solutions).
 
 <!-- activity -->
-[Browse my public repositories](https://github.com/404MigzNotFound?tab=repositories)
+[3 original public repositories](https://github.com/404MigzNotFound?tab=repositories&type=source) · 0 stars · 0 forks received
 <!-- /activity -->
