@@ -1,4 +1,4 @@
-[![Miguel Karlo Albaniel • Integration Engineer & Full-Stack Developer • Open the interactive portfolio](signal.svg)](https://404migznotfound.github.io/Personal-Portfolio-Migz/)
+[![Miguel Karlo Albaniel • Integration Engineer & Full-Stack Developer • Open the interactive portfolio](signal.svg?v=2)](https://404migznotfound.github.io/Personal-Portfolio-Migz/)
 
 I help schools roll out Apple devices. When a student can sign in but a classroom app never arrives, I trace the issue through enrollment, group membership and license assignment. I build browser simulations so other people can practice that kind of troubleshooting.
 
@@ -29,5 +29,8 @@ I help schools roll out Apple devices. When a student can sign in but a classroo
 
 [![Skillgrid tests](https://github.com/404MigzNotFound/skillgrid/actions/workflows/deploy.yml/badge.svg)](https://github.com/404MigzNotFound/skillgrid/actions/workflows/deploy.yml)
 [![PacketForge tests](https://github.com/404MigzNotFound/packetforge/actions/workflows/deploy.yml/badge.svg)](https://github.com/404MigzNotFound/packetforge/actions/workflows/deploy.yml)
+
+[![Splicewing speech checks](https://github.com/404MigzNotFound/splicewing/actions/workflows/speech.yml/badge.svg)](https://github.com/404MigzNotFound/splicewing/actions/workflows/speech.yml)
+[![Portfolio checks](https://github.com/404MigzNotFound/Personal-Portfolio-Migz/actions/workflows/deploy.yml/badge.svg)](https://github.com/404MigzNotFound/Personal-Portfolio-Migz/actions/workflows/deploy.yml)
 
 [How to contribute](CONTRIBUTING.md) · [Open the low-data portfolio](https://404migznotfound.github.io/Personal-Portfolio-Migz/?lite=1)
