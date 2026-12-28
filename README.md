@@ -24,7 +24,7 @@ I help schools roll out Apple devices. When a student can sign in but a classroo
 ## Public projects
 
 <!-- activity -->
-[5 original public repositories](https://github.com/404MigzNotFound?tab=repositories&type=source) · 0 stars · 0 forks received
+[6 original public repositories](https://github.com/404MigzNotFound?tab=repositories&type=source) · 0 stars · 0 forks received
 <!-- /activity -->
 
 [![Skillgrid tests](https://github.com/404MigzNotFound/skillgrid/actions/workflows/deploy.yml/badge.svg)](https://github.com/404MigzNotFound/skillgrid/actions/workflows/deploy.yml)
