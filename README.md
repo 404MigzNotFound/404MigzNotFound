@@ -33,4 +33,4 @@ I help schools roll out Apple devices. When a student can sign in but a classroo
 [![Splicewing speech checks](https://github.com/404MigzNotFound/splicewing/actions/workflows/speech.yml/badge.svg)](https://github.com/404MigzNotFound/splicewing/actions/workflows/speech.yml)
 [![Portfolio checks](https://github.com/404MigzNotFound/Personal-Portfolio-Migz/actions/workflows/deploy.yml/badge.svg)](https://github.com/404MigzNotFound/Personal-Portfolio-Migz/actions/workflows/deploy.yml)
 
-[How to contribute](CONTRIBUTING.md) · [Open the low-data portfolio](https://404migznotfound.github.io/Personal-Portfolio-Migz/?lite=1)
+[How to contribute](CONTRIBUTING.md) 
