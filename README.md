@@ -12,6 +12,7 @@ I help schools roll out Apple devices. When a student can sign in but a classroo
 | [PacketForge](https://404migznotfound.github.io/packetforge/) | Pause the network, open a packet and trace its route through the firewall. | [Network simulator](https://github.com/404MigzNotFound/packetforge) |
 | [Splicewing](https://404migznotfound.github.io/splicewing/) | Trim the animated sunset to four seconds and compare the new subtitle timestamps with the original cues. | [Video editor](https://github.com/404MigzNotFound/splicewing) |
 | [Integration Command Center](https://404migznotfound.github.io/Personal-Portfolio-Migz/#cases/architecture) | Interrupt a simulated app assignment and find the missing step. | [3D portfolio](https://github.com/404MigzNotFound/Personal-Portfolio-Migz) |
+| [LuminaKeys](https://404migznotfound.github.io/LuminaKeys/) | Turn a song into a piano lesson: try a built-in score, import an MP3, WAV or MIDI file, then practice one hand at a time. | [Piano learning app](https://github.com/404MigzNotFound/LuminaKeys) |
 
 ## How I work
 
